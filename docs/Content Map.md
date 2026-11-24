@@ -37,6 +37,8 @@
 | Metro Planner landing page | 待确认 | Metro Planner | 未来展示 Metro Planner 产品定位、平台状态和 CTA | 待确认，应来自 metro-planner 文档或用户确认 | 待确认 | planned | 不可自动创建；需先确认定位、route、资产和 CTA | 是，创建后同步 |
 | Other App landing pages | 待确认 | 待确认 | 未来承载其他 App 或项目主页 | 待确认 | 待确认 | planned | 不可自动创建；需先确认项目是否适合公开展示 | 视项目状态决定 |
 
+> WealthX 产品页：常驻文案不标 App 发行版本；Pro 一次买断与月度、年度订阅并列。保留普通 iPhone 首屏，其后仅增加一处 iPhone Duo 预算双栏。合成 Demo 图见 `assets/wealthx/duo/provenance.json`；新增中英文案独立存放于 `i18n/wealthx-product/copy.js` 并随已有语言选择切换，不修改全站 locale、翻译工作流、隐私内容或入口。
+
 ## 内容来源规则
 
 - WERD 不直接决定项目优先级；项目优先级来自 `Control Center/Portfolio`。

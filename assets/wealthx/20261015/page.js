@@ -29,6 +29,35 @@
   }
   function t(key) { return messages[key] ?? fallback[key] ?? key; }
   function sourceLocale() { return activeLocale.startsWith('zh-') ? 'zh-Hans' : activeLocale === 'ja' ? 'ja' : 'en-US'; }
+  function applyDuoImage(source) {
+    const preview = document.querySelector('[data-duo-image]');
+    const link = document.querySelector('[data-duo-open]');
+    if (!preview || !link) return;
+    const path = `assets/wealthx/duo/budget.${source}`;
+    const candidates = `${path}.640.webp 640w, ${path}.1280.webp 1280w`;
+    if (preview.getAttribute('srcset') !== candidates) {
+      preview.srcset = candidates;
+      preview.src = `${path}.1280.webp`;
+    }
+    link.href = `${path}.full.webp`;
+  }
+  function applyProductCopy(locale) {
+    const source = locale.startsWith('zh-') ? 'zh-Hans' : 'en-US';
+    const catalog = window.wealthxProductCopy;
+    const copy = catalog?.[source];
+    const contentLocale = copy ? source : 'en-US';
+    document.querySelectorAll('[data-wealthx-product-copy]').forEach(node => {
+      const value = copy?.[node.dataset.wealthxProductCopy];
+      if (typeof value === 'string') node.textContent = value;
+      node.lang = contentLocale;
+    });
+    document.querySelectorAll('[data-wealthx-product-alt]').forEach(node => {
+      const value = copy?.[node.dataset.wealthxProductAlt];
+      if (typeof value === 'string') node.setAttribute('alt', value);
+      node.lang = contentLocale;
+    });
+    applyDuoImage(contentLocale);
+  }
   function applyImages() {
     const source = sourceLocale(); root.dataset.screenshotLocale = source;
     document.querySelectorAll('[data-product-shot]').forEach(img => {
@@ -97,7 +126,7 @@
       setTitleLines('#hero-title',['お金の流れを知り、','次の一歩を整える。']);
       setTitleLines('#sharing-title',['共同支出の負担を、','ひとりずつ明確に。']);
     }
-    applyPrivacyCopy(); applyImages(); updateLinks(); applySchema();
+    applyPrivacyCopy(); applyProductCopy(activeLocale); applyImages(); updateLinks(); applySchema();
   }
   async function changeLocale(locale) {
     const currentRequest = ++requestNumber;
@@ -138,6 +167,7 @@
   }).catch(error => {
     root.lang = 'en-US'; root.dataset.theme = 'light';
     document.querySelectorAll('[data-product-shot]').forEach(img => { img.src = `${imageRoot}/devices/${img.dataset.productShot}.en-US.light.png`; });
+    applyProductCopy("en-US");
     selection.disabled = true; toggle.disabled = true;
     restoreHash();
     console.error(error);

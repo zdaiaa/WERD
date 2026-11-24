@@ -1,0 +1,39 @@
+{
+  "purpose": "One WealthX homepage feature image, Budget list beside the selected category on unfolded iPhone Duo.",
+  "source": "WealthX October 31 App Store marketing campaign; synthetic locale-specific Demo, not any user's ledger.",
+  "source_manifest": "WealthX/operations/media-library/working/asc-iphone-duo-314-20261031/delivery-manifest.json",
+  "source_evidence": "campaign production-delivery.json and local visual inspection; original marketing export read back pixel-identically in November; do not infer current Store visibility",
+  "locale_policy": {
+    "zh-*": "zh-Hans screenshot",
+    "all other locales": "en-US screenshot"
+  },
+  "appearance": "Unframed original light capture on both website themes, no device artwork or campaign title.",
+  "captured_size": [
+    2853,
+    2007
+  ],
+  "sizes": {
+    "640": [
+      640,
+      450
+    ],
+    "1280": [
+      1280,
+      900
+    ],
+    "full": [
+      2853,
+      2007
+    ]
+  },
+  "sources": {
+    "en-US": {
+      "file": "Raw/en-US/02-budgetview-en-US-demo.png",
+      "sha256": "c372ddccfcd9dccf705c4311430616d6e5bd4c89f767265e12de7c899dca19f8"
+    },
+    "zh-Hans": {
+      "file": "Raw/zh-Hans/02-budgetview-zh-Hans-demo.png",
+      "sha256": "021f7c613267fc1ce2ca3505971fdb7afa45a91599973aa3cad8df87438d5df0"
+    }
+  }
+}
