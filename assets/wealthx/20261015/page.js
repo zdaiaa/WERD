@@ -5,6 +5,13 @@
   const toggle = document.querySelector('#theme-toggle');
   const query = new URLSearchParams(location.search);
   const imageRoot = 'assets/wealthx/20261015';
+  const privacySection = document.querySelector('#privacy');
+  const privacyNote = document.querySelector('#privacy-language-note');
+  const privacyNodes = [...document.querySelectorAll('#privacy [data-privacy-i18n]')];
+  const privacyFallback = new Map(privacyNodes.map(node => [node.dataset.privacyI18n, node.textContent]));
+  let privacyTranslations = {};
+  try { privacyTranslations = JSON.parse(document.querySelector('#privacy-translations')?.textContent || '{}') || {}; }
+  catch (error) { console.error(error); }
   let config, messages, fallback, activeLocale, requestNumber = 0;
   let theme = query.get('theme');
   if (!['light', 'dark'].includes(theme)) {
@@ -58,6 +65,20 @@
     const node = document.querySelector(selector); node.replaceChildren();
     lines.forEach((line,index) => { if(index) node.append(document.createElement('br')); node.append(document.createTextNode(line)); });
   }
+  function applyPrivacyCopy() {
+    if (!privacySection || !privacyNodes.length) return;
+    const translation = privacyTranslations[activeLocale];
+    const complete = translation && privacyNodes.every(node => {
+      const value = translation[node.dataset.privacyI18n];
+      return typeof value === 'string' && value.trim().length > 0;
+    });
+    privacySection.lang = complete ? activeLocale : 'en-US';
+    for (const node of privacyNodes) {
+      const key = node.dataset.privacyI18n;
+      node.textContent = complete ? translation[key] : privacyFallback.get(key);
+    }
+    if (privacyNote) privacyNote.hidden = Boolean(complete || activeLocale.split('-')[0] === 'en');
+  }
   function applyCopy() {
     root.lang = activeLocale;
     root.dir = config.locales.find(locale => locale.code === activeLocale)?.dir || 'ltr';
@@ -76,7 +97,7 @@
       setTitleLines('#hero-title',['お金の流れを知り、','次の一歩を整える。']);
       setTitleLines('#sharing-title',['共同支出の負担を、','ひとりずつ明確に。']);
     }
-    applyImages(); updateLinks(); applySchema();
+    applyPrivacyCopy(); applyImages(); updateLinks(); applySchema();
   }
   async function changeLocale(locale) {
     const currentRequest = ++requestNumber;
@@ -118,6 +139,7 @@
     root.lang = 'en-US'; root.dataset.theme = 'light';
     document.querySelectorAll('[data-product-shot]').forEach(img => { img.src = `${imageRoot}/devices/${img.dataset.productShot}.en-US.light.png`; });
     selection.disabled = true; toggle.disabled = true;
+    restoreHash();
     console.error(error);
   });
 })();
