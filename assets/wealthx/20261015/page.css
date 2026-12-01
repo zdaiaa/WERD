@@ -32,11 +32,9 @@ img[data-product-shot]:not([src]){display:none}
 .duo-section{padding-block:clamp(56px,8vw,104px)}
 .duo-kicker{margin-bottom:18px;color:var(--accent);font-size:14px;font-weight:600;line-height:1.5}
 .duo-preview{width:min(100%,860px);margin:36px auto 0}
-.duo-preview a{display:block;text-align:center;border-radius:20px}
-.duo-preview img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:20px}
+.duo-preview img{display:block;width:100%;height:auto}
 .duo-preview img:not([src]){display:none}
-.duo-open-text{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;color:var(--accent);font-size:14px;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:720px){
   .duo-preview{margin-top:26px}
-  .duo-preview a,.duo-preview img{border-radius:14px}
+
 }

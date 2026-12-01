@@ -31,15 +31,13 @@
   function sourceLocale() { return activeLocale.startsWith('zh-') ? 'zh-Hans' : activeLocale === 'ja' ? 'ja' : 'en-US'; }
   function applyDuoImage(source) {
     const preview = document.querySelector('[data-duo-image]');
-    const link = document.querySelector('[data-duo-open]');
-    if (!preview || !link) return;
-    const path = `assets/wealthx/duo/budget.${source}`;
+    if (!preview) return;
+    const path = `assets/wealthx/duo/budget-framed.${source}`;
     const candidates = `${path}.640.webp 640w, ${path}.1280.webp 1280w`;
     if (preview.getAttribute('srcset') !== candidates) {
       preview.srcset = candidates;
       preview.src = `${path}.1280.webp`;
     }
-    link.href = `${path}.full.webp`;
   }
   function applyProductCopy(locale) {
     const source = locale.startsWith('zh-') ? 'zh-Hans' : 'en-US';
