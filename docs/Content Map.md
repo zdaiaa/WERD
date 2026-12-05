@@ -36,7 +36,7 @@
 
 | 页面名称 | URL / route | 所属业务线 | 页面目的 | 主要文案来源 | 视觉资产来源 | 当前状态 | Codex 自动维护 | 是否同步到 Control Center portfolio dashboard |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| WERD 产品入口页 | `/WERD/` 或 `index.html` | Portfolio Web Hub | 同级展示 WealthX、SightReader、TravelX，并保留 Biography 导航 | `index.html` 内嵌中英文文案 | 三款 App light/dark AppIcon（来源记录见 `assets/app-icon-provenance.json`）；WealthX 2026-10-15 hero 图 | active | 可以维护结构和已确认文案；导航变化需确认 | 是 |
+| WERD 产品入口页 | `/WERD/` 或 `index.html` | Portfolio Web Hub | 同级展示 WealthX、SightReader、TravelX，Biography 仅从首页页脚进入 | `index.html` 内嵌中英文文案 | 三款 App light/dark AppIcon（来源记录见 `assets/app-icon-provenance.json`）；WealthX 2026-10-15 hero 图 | active | 可以维护结构和已确认文案；导航变化需确认 | 是 |
 | WealthX landing page | `/WERD/wealthx.html` | WealthX | 展示 WealthX 产品定位、功能、FAQ、隐私政策和 App Store CTA | `wealthx.html`、`i18n/en-US.json`、`i18n/zh-Hans.json`；产品事实需回到 WealthX 源文件确认 | `assets/wealthx/20261015/` 中的图标、设备图、社交预览和 `device-assets.json` | active | 仅限已确认事实、格式、链接检查和 i18n 缺口；SEO/隐私/CTA 需确认 | 是 |
 | SightReader 英文页 | `/WERD/sightreader.html` | SightReader | 英文产品功能、购买机制、完整隐私政策与支持信息 | 页面内文案；产品事实来自 SightReader 当前源文件与用户确认 | AppIcon；`assets/sightreader/screenshots/` 四张原始 App 截屏 + `assets/sightreader/device-mockups/` 四张 M5 iPad WebP mockup | active | App Store 销售状态不在页面中陈述；功能与购买信息按已核实来源维护 | 是 |
 | SightReader 简体中文页 | `/WERD/sightreader-zh-Hans.html` | SightReader | 简体中文产品功能、购买机制、完整隐私政策与支持信息 | 页面内文案；产品事实来自 SightReader 当前源文件与用户确认 | AppIcon；`assets/sightreader/screenshots/` 四张原始 App 截屏 + `assets/sightreader/device-mockups/` 四张 M5 iPad WebP mockup | active | 同上 | 是 |
@@ -62,7 +62,7 @@
 ### `index.html`
 
 - 状态：active；2026-10-15 更新 WealthX 入口。
-- 当前目的：WERD 产品入口页，同级展示 WealthX、SightReader、TravelX，并保留 Biography 与 WealthX 隐私链接。
+- 当前目的：WERD 产品入口页，同级展示 WealthX、SightReader、TravelX，首页页脚保留 Biography 与 WealthX 隐私链接。
 - WealthX 入口：首屏使用 WealthX 当前产品介绍，移除维护者视角的未来入口说明；最新总览完整设备图、当前图标、分摊介绍与直达 `wealthx.html?lang=…#sharing` 的链接。
 - 图片契约：`data-product-shot="overview"`，由 `assets/wealthx/20261015/hub.js` 按语言与主题选择图片；中文组 → zh-Hans，日文 → ja，其余 → en-US。
 
@@ -123,3 +123,8 @@
 - 自动发布个人履历变更。
 - 自动改隐私政策。
 - 自动变更部署配置。
+
+## 全站产品导航（2026-12-05）
+
+- 公开首页、三款产品中英页面及 Biography 使用同一顶部顺序：WERD、WealthX、SightReader、TravelX。产品页原有分区导航保留。
+- Biography 不在顶部导航，仅从 WERD 首页页脚进入，独立 URL 保持不变。

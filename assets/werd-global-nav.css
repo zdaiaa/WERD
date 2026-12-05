@@ -1,0 +1,52 @@
+.werd-global-nav {
+  box-sizing: border-box;
+  width: 100%;
+  color: #1d1d1f;
+  background: #f5f5f7;
+  font: 500 13px/1.25 -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+}
+.werd-global-nav__inner {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: 482px;
+  margin-inline: auto;
+  padding-inline: 8px;
+}
+.werd-global-nav a {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 44px;
+  min-width: 0;
+  border-bottom: 2px solid transparent;
+  color: #424245;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.werd-global-nav a:hover { color: #000; }
+.werd-global-nav a[aria-current="page"] { border-bottom-color: currentColor; color: #1d1d1f; font-weight: 650; }
+.werd-global-nav a:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; border-radius: 5px; }
+.werd-global-nav__mark {
+  display: grid;
+  place-items: center;
+  background: #1d1d1f;
+  color: #fff;
+  width: 23px;
+  height: 23px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 800;
+}
+[data-theme="dark"] .werd-global-nav { background: #171719; color: #f5f5f7; }
+[data-theme="dark"] .werd-global-nav a { color: #c8c8cc; }
+[data-theme="dark"] .werd-global-nav a:hover,
+[data-theme="dark"] .werd-global-nav a[aria-current="page"] { color: #f5f5f7; }
+[data-theme="dark"] .werd-global-nav__mark { background: #f5f5f7; color: #000; }
+.werd-local-preferences .nav-inner, .portfolio-home .topbar.werd-local-preferences { justify-content: flex-end; }
+@media (max-width: 420px) {
+  .werd-global-nav { font-size: 12px; }
+  .werd-global-nav__word { display: none; }
+}

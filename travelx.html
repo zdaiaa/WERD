@@ -35,11 +35,20 @@
   </script>
   <script src="assets/travelx.js?v=werd-return" defer></script>
   <script src="assets/app-icons.js" defer></script>
-  <link rel="stylesheet" href="assets/product-return.css">
+  <link rel="stylesheet" href="assets/werd-global-nav.css?v=1">
+  <script src="assets/werd-global-nav.js?v=1" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main"><span data-tx="nav.skip">Skip to content</span></a>
-  <header class="nav">
+  <nav class="werd-global-nav" aria-label="Product navigation">
+  <div class="werd-global-nav__inner">
+    <a data-werd-destination="home" href="index.html?lang=en-US" aria-label="WERD" data-werd-return><span class="werd-global-nav__mark" aria-hidden="true">W</span><span class="werd-global-nav__word">WERD</span></a>
+    <a data-werd-destination="wealthx" href="wealthx.html?lang=en-US">WealthX</a>
+    <a data-werd-destination="sightreader" href="sightreader.html?lang=en-US">SightReader</a>
+    <a data-werd-destination="travelx" href="travelx.html?lang=en-US" aria-current="page">TravelX</a>
+  </div>
+</nav>
+<header class="nav">
     <div class="nav-inner rail">
       <a class="brand" href="#top"><span class="brand-art" aria-hidden="true"><img data-app-icon="travelx" data-icon-light="assets/travelx/appicon.light.png" data-icon-dark="assets/travelx/appicon.dark.png" width="36" height="36" class="app-icon" src="assets/travelx/appicon.light.png" alt="" /></span><span>TravelX</span></a>
       <nav class="nav-links" aria-label="TravelX"><a href="#features"><span data-tx="nav.features">Overview</span></a>
@@ -53,7 +62,6 @@
       </div>
     </div>
   </header>
-<div class="rail werd-return"><a class="werd-return-link" aria-label="WERD" data-werd-return href="index.html?lang=en-US"><span class="werd-return-mark" aria-hidden="true">W</span></a></div>
   <main id="main">
     <section class="hero rail tx-preview-hero" aria-labelledby="hero-title">
       <div class="hero-copy">

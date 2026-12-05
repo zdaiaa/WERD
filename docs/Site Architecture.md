@@ -216,3 +216,8 @@ WERD 不负责 portfolio 层决策；portfolio 层决策由总项目 `Control Ce
 - 修改隐私政策、Terms、法律声明。
 - 修改部署 workflow。
 - 发布前对外品牌定位。
+
+## 全局产品导航（2026-12-05）
+
+- 全局顶部仅列 WERD、WealthX、SightReader、TravelX，产品页保留第二级分区链接；Biography 作为 WERD 首页页脚入口，不占顶部位置。
+- 链接支持无需 JavaScript 的静态页面导航；跨页保留适用的语言和外观偏好，不修改现有路由。

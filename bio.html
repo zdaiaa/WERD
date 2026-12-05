@@ -473,24 +473,26 @@
     }
   </style>
   <link rel="stylesheet" href="assets/werd-premium.css" />
+  <link rel="stylesheet" href="assets/werd-global-nav.css?v=1">
+  <script src="assets/werd-global-nav.js?v=1" defer></script>
 </head>
 <body>
-  <nav class="nav" aria-label="Main navigation">
+  <nav class="werd-global-nav" aria-label="Product navigation">
+  <div class="werd-global-nav__inner">
+    <a data-werd-destination="home" href="index.html?lang=en-US" aria-label="WERD" id="home-link"><span class="werd-global-nav__mark" aria-hidden="true">W</span><span class="werd-global-nav__word">WERD</span></a>
+    <a data-werd-destination="wealthx" href="wealthx.html?lang=en-US">WealthX</a>
+    <a data-werd-destination="sightreader" href="sightreader.html?lang=en-US">SightReader</a>
+    <a data-werd-destination="travelx" href="travelx.html?lang=en-US">TravelX</a>
+  </div>
+</nav>
+<div class="nav werd-local-preferences">
     <div class="nav-inner">
-      <a class="brand" id="home-link" href="index.html" aria-label="WERD home">
-        <span class="brand-mark" aria-hidden="true">W</span>
-        <span>WERD</span>
-      </a>
-      <div class="nav-links">
-        <a id="nav-home-link" href="index.html" data-i18n="nav_home">Home</a>
-        <a id="nav-wealthx-link" href="wealthx.html" data-i18n="nav_wealthx">WealthX</a>
-      </div>
       <div class="nav-controls">
         <select class="control" id="language-select" aria-label="Language"></select>
         <button class="control" id="theme-toggle" type="button" data-i18n="theme_dark">Dark</button>
       </div>
     </div>
-  </nav>
+  </div>
 
   <main>
     <section class="hero" aria-labelledby="hero-title">
@@ -767,10 +769,10 @@
 
     function updateLinks() {
       const suffix = `?lang=${encodeURIComponent(activeLocale)}`;
-      ["home-link", "nav-home-link", "final-home-link", "footer-home-link"].forEach((id) => {
+      ["home-link", "final-home-link", "footer-home-link"].forEach((id) => {
         document.getElementById(id).href = `index.html${suffix}`;
       });
-      ["nav-wealthx-link", "hero-wealthx-link", "footer-wealthx-link"].forEach((id) => {
+      ["hero-wealthx-link", "footer-wealthx-link"].forEach((id) => {
         document.getElementById(id).href = `wealthx.html${suffix}`;
       });
     }
