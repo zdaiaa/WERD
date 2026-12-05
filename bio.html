@@ -309,18 +309,21 @@
 
     .signal-grid {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(6, minmax(0, 1fr));
       gap: 14px;
       margin-top: 32px;
     }
 
     .signal-card {
+      grid-column: span 2;
       min-height: 190px;
       border: 1px solid var(--line);
       border-radius: 8px;
       background: var(--paper);
       padding: 20px;
     }
+
+    .signal-card:nth-last-child(-n+2) { grid-column: span 3; }
 
     .signal-card h3 {
       margin: 0 0 10px;
@@ -433,6 +436,8 @@
       .style-list {
         grid-template-columns: 1fr 1fr;
       }
+      .signal-grid > .signal-card { grid-column: auto; }
+      .signal-grid > .signal-current { grid-column: 1 / -1; }
     }
 
     @media (max-width: 680px) {
@@ -526,9 +531,9 @@
         <p class="section-lede" data-i18n="profile_lede">A concise public profile for the work behind WERD and WealthX.</p>
       </div>
       <div class="body-copy">
-        <p data-i18n="profile_body1">Eric Dai is a supply chain and logistics professional focused on planning execution, partner coordination, and operational visibility. At Apple, he supported iPhone supply and shipment readiness, weekly risk reviews, CTB visibility, and EOL-to-NPI transition work across OEM and cross-functional partners.</p>
-        <p data-i18n="profile_body2">At IKEA, he managed supplier and 3PL performance, supported transportation capacity allocation, and helped coordinate DC transition workflows across WMS, transportation, and partner execution.</p>
-        <p data-i18n="profile_body3">His work sits at the intersection of operations and automation: structured planning, clear evidence, and practical tools that make repeated work easier to run.</p>
+        <p data-i18n="profile_body1">Eric Dai is a Site Integrated Planner at Diageo, where he works on distribution planning for imported spirits. His role includes maintaining a rolling 18-month shipment plan, coordinating supply with manufacturing and logistics teams, and monitoring inventory and delivery risks.</p>
+        <p data-i18n="profile_body2">He previously worked on iPhone supply planning at Apple and transport planning at IKEA.</p>
+        <p data-i18n="profile_body3">He brings the same habit of comparing plans with actuals to WealthX, the personal finance app he develops independently.</p>
       </div>
     </section>
 
@@ -538,6 +543,10 @@
         <p class="section-lede" data-i18n="signals_lede">The public claims stay grounded in documented planning, logistics, analytics, and product-building work.</p>
       </div>
       <div class="signal-grid">
+        <article class="signal-card signal-current">
+          <h3 data-i18n="signal_diageo_title">Diageo</h3>
+          <p data-i18n="signal_diageo_body">Site Integrated Planner for imported spirits, spanning rolling shipment planning, supply coordination, and inventory and delivery risk.</p>
+        </article>
         <article class="signal-card">
           <h3 data-i18n="signal_apple_title">Apple</h3>
           <p data-i18n="signal_apple_body">Supply planning experience across shipment readiness, risk reviews, CTB visibility, and EOL-to-NPI transition support.</p>
@@ -638,13 +647,15 @@
         nav_wealthx: "WealthX",
         og_description: "Supply chain and logistics planner with Apple and IKEA experience, combining execution discipline with analytics automation and hands-on product building.",
         og_title: "Eric Dai Biography - WERD",
-        profile_body1: "Eric Dai is a supply chain and logistics professional focused on planning execution, partner coordination, and operational visibility. At Apple, he supported iPhone supply and shipment readiness, weekly risk reviews, CTB visibility, and EOL-to-NPI transition work across OEM and cross-functional partners.",
-        profile_body2: "At IKEA, he managed supplier and 3PL performance, supported transportation capacity allocation, and helped coordinate DC transition workflows across WMS, transportation, and partner execution.",
-        profile_body3: "His work sits at the intersection of operations and automation: structured planning, clear evidence, and practical tools that make repeated work easier to run.",
+        profile_body1: "Eric Dai is a Site Integrated Planner at Diageo, where he works on distribution planning for imported spirits. His role includes maintaining a rolling 18-month shipment plan, coordinating supply with manufacturing and logistics teams, and monitoring inventory and delivery risks.",
+        profile_body2: "He previously worked on iPhone supply planning at Apple and transport planning at IKEA.",
+        profile_body3: "He brings the same habit of comparing plans with actuals to WealthX, the personal finance app he develops independently.",
         profile_lede: "A concise public profile for the work behind WERD and WealthX.",
         profile_title: "Supply chain planning, operational visibility, and practical automation.",
         signal_analytics_body: "Automation practice with Tableau, Power BI, SQL, Python, and operational reporting workflows.",
         signal_analytics_title: "Analytics",
+        signal_diageo_title: "Diageo",
+        signal_diageo_body: "Site Integrated Planner for imported spirits, spanning rolling shipment planning, supply coordination, and inventory and delivery risk.",
         signal_apple_body: "Supply planning experience across shipment readiness, risk reviews, CTB visibility, and EOL-to-NPI transition support.",
         signal_apple_title: "Apple",
         signal_builder_body: "Product-building signal through a personal finance iOS app distributed to 80+ countries and regions.",
@@ -688,13 +699,15 @@
         nav_wealthx: "WealthX",
         og_description: "具备 Apple 与 IKEA 供应链/物流规划经验，擅长把运营执行、数据可视化和自动化工具结合起来。",
         og_title: "Eric Dai 个人简介 - WERD",
-        profile_body1: "Eric Dai 是一名供应链与物流方向的运营规划从业者，关注计划执行、跨团队协作和运营可视化。在 Apple，他参与 iPhone 供需与出货准备、周度供应风险 review、CTB 可视化，以及 EOL 到 NPI 过渡相关工作，协同 OEM 和跨职能团队推进执行。",
-        profile_body2: "在 IKEA，他负责供应商与 3PL 物流表现管理，参与运输容量协调，并支持 DC 切换中 WMS、运输流程和合作伙伴执行的衔接。",
-        profile_body3: "他的工作方式结合运营经验和自动化能力：基于事实判断问题，用清晰流程推进执行，用实用工具减少重复工作。",
+        profile_body1: "Eric Dai 现任帝亚吉欧 Site Integrated Planner，负责进口烈酒的分销计划，包括制定滚动 18 个月发运计划、与生产及物流团队协调供应，以及跟进库存和交付风险。",
+        profile_body2: "此前，他在 Apple 从事 iPhone 供应规划，在 IKEA 从事运输规划。",
+        profile_body3: "他也把对比计划与实际的方法用在独立开发的个人财务 App WealthX 中，帮助用户看清预算与实际支出的差异。",
         profile_lede: "一份面向 WERD 与 WealthX 背后工作方式的简洁公开简介。",
         profile_title: "供应链规划、运营可视化和实用自动化。",
         signal_analytics_body: "具备 Tableau、Power BI、SQL、Python 等数据分析与自动化实践。",
         signal_analytics_title: "数据分析",
+        signal_diageo_title: "帝亚吉欧",
+        signal_diageo_body: "进口烈酒分销规划，涵盖滚动发运计划、供应协调及库存和交付风险跟进。",
         signal_apple_body: "Apple 供应规划经历，覆盖出货准备、风险 review、CTB 可视化和 EOL-to-NPI 过渡支持。",
         signal_apple_title: "Apple",
         signal_builder_body: "通过个人财务 iOS 应用发布到 80+ 国家和地区，体现产品构建和自动化能力。",
