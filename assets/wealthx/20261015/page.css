@@ -38,3 +38,14 @@ img[data-product-shot]:not([src]){display:none}
   .duo-preview{margin-top:26px}
 
 }
+
+/* The desktop header links are hidden on narrow screens. Keep the same links
+   in a wrapping, non-sticky row instead of taking up more sticky header space. */
+.section-jump{display:none}
+@media(max-width:1100px){
+  .section-jump{display:flex;flex-wrap:wrap;gap:0 20px;padding-top:6px;font-size:14px}
+  .section-jump a{display:inline-flex;align-items:center;min-width:44px;min-height:44px;color:var(--accent)}
+  .section-jump a:hover{text-decoration:underline}
+}
+.hero-product{flex-direction:column}
+.screenshot-language-note{margin-top:12px;color:var(--muted);font-size:13px;line-height:1.5;text-align:center}

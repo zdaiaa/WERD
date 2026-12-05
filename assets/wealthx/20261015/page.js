@@ -13,11 +13,13 @@
   try { privacyTranslations = JSON.parse(document.querySelector('#privacy-translations')?.textContent || '{}') || {}; }
   catch (error) { console.error(error); }
   let config, messages, fallback, activeLocale, requestNumber = 0;
+  const systemTheme = matchMedia('(prefers-color-scheme: dark)');
+  let followSystem = query.get('theme') === 'system';
   let theme = query.get('theme');
-  if (!['light', 'dark'].includes(theme)) {
+  if (!followSystem && !['light', 'dark'].includes(theme)) {
     try { theme = localStorage.getItem('werd-theme'); } catch { /* Storage is optional. */ }
   }
-  if (!['light', 'dark'].includes(theme)) theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  if (!['light', 'dark'].includes(theme)) theme = systemTheme.matches ? 'dark' : 'light';
   root.dataset.theme = theme;
 
   function readJson(path) {
@@ -29,6 +31,31 @@
   }
   function t(key) { return messages[key] ?? fallback[key] ?? key; }
   function sourceLocale() { return activeLocale.startsWith('zh-') ? 'zh-Hans' : activeLocale === 'ja' ? 'ja' : 'en-US'; }
+  const traditionalProductCopy = {
+    wx_pro_hero: 'WealthX Pro 可一次買斷，也可按月或按年訂閱。',
+    wx_duo_title: '預算總覽與明細，並排查看。',
+    wx_duo_body: '展開 iPhone Duo 後，查看個別預算的明細時，左側仍會顯示預算列表。',
+    wx_duo_alt: 'iPhone Duo 上的 WealthX：左側是預算列表，右側是餐飲支出的分類明細。',
+    wx_pro_faq_q: '如何購買 WealthX Pro？',
+    wx_pro_faq_a: 'WealthX Pro 可一次買斷，無須續訂，也可按月或按年訂閱。若你透過 Apple 訂閱並開啟了自動續訂，請在購買永久版前關閉自動續訂。已付費的期間仍可繼續使用 Pro。'
+  };
+  const screenshotNotices = {
+    'en-US': {
+      'en-US': 'Screenshot shown in English (US).',
+      'zh-Hans': 'Screenshot shown in Simplified Chinese.',
+      ja: 'Screenshot shown in Japanese.'
+    },
+    'zh-Hant': { 'zh-Hans': '截圖為簡體中文介面。' },
+    ja: { 'en-US': '画面は英語（米国）の表示例です。' }
+  };
+  function applyScreenshotNotice(slot, locale, source) {
+    const note = document.querySelector(`[data-screenshot-fallback="${slot}"]`);
+    const supported = screenshotNotices[locale]?.[source];
+    const text = source === locale ? '' : supported || screenshotNotices['en-US'][source] || '';
+    note.textContent = text;
+    note.lang = supported ? locale : 'en-US';
+    note.hidden = !text;
+  }
   function applyDuoImage(source) {
     const preview = document.querySelector('[data-duo-image]');
     if (!preview) return;
@@ -40,10 +67,10 @@
     }
   }
   function applyProductCopy(locale) {
-    const source = locale.startsWith('zh-') ? 'zh-Hans' : 'en-US';
-    const catalog = window.wealthxProductCopy;
-    const copy = catalog?.[source];
-    const contentLocale = copy ? source : 'en-US';
+    const duoSource = locale.startsWith('zh-') ? 'zh-Hans' : 'en-US';
+    const contentSource = locale === 'zh-Hant' ? 'zh-Hant' : duoSource;
+    const copy = contentSource === 'zh-Hant' ? traditionalProductCopy : window.wealthxProductCopy?.[contentSource];
+    const contentLocale = copy ? contentSource : 'en-US';
     document.querySelectorAll('[data-wealthx-product-copy]').forEach(node => {
       const value = copy?.[node.dataset.wealthxProductCopy];
       if (typeof value === 'string') node.textContent = value;
@@ -54,10 +81,12 @@
       if (typeof value === 'string') node.setAttribute('alt', value);
       node.lang = contentLocale;
     });
-    applyDuoImage(contentLocale);
+    applyDuoImage(duoSource);
+    applyScreenshotNotice('duo', locale, duoSource);
   }
   function applyImages() {
     const source = sourceLocale(); root.dataset.screenshotLocale = source;
+    applyScreenshotNotice('overview', activeLocale, source);
     document.querySelectorAll('[data-product-shot]').forEach(img => {
       const path = `${imageRoot}/devices/${img.dataset.productShot}.${source}.${theme}.png`;
       if (img.getAttribute('src') !== path) img.src = path;
@@ -67,9 +96,10 @@
     toggle.setAttribute('aria-label', t(theme === 'dark' ? 'wx_switch_light' : 'wx_switch_dark'));
   }
   function updateLinks() {
-    const suffix = `?lang=${encodeURIComponent(activeLocale)}&theme=${theme}`;
+    const preference = followSystem ? 'system' : theme;
+    const suffix = `?lang=${encodeURIComponent(activeLocale)}&theme=${preference}`;
     document.querySelectorAll('[data-home-link]').forEach(link => { link.href = `index.html${suffix}`; });
-    const url = new URL(location.href); url.searchParams.set('lang', activeLocale); url.searchParams.set('theme', theme);
+    const url = new URL(location.href); url.searchParams.set('lang', activeLocale); url.searchParams.set('theme', preference);
     history.replaceState(null, '', url);
   }
   function applySchema() {
@@ -157,7 +187,13 @@
     for(const locale of config.locales) { const option = document.createElement('option'); option.value = locale.code; option.textContent = locale.label; selection.append(option); }
     applyCopy(); restoreHash();
     selection.addEventListener('change',()=>changeLocale(selection.value));
+    systemTheme.addEventListener('change', () => {
+      if (!followSystem) return;
+      theme = systemTheme.matches ? 'dark' : 'light';
+      root.dataset.theme = theme; applyImages(); updateLinks();
+    });
     toggle.addEventListener('click',()=>{
+      followSystem = false;
       theme = theme === 'dark' ? 'light' : 'dark'; root.dataset.theme = theme; applyImages(); updateLinks();
       try { localStorage.setItem('werd-theme',theme); } catch { /* No persistence is required. */ }
     });
@@ -166,6 +202,7 @@
     root.lang = 'en-US'; root.dataset.theme = 'light';
     document.querySelectorAll('[data-product-shot]').forEach(img => { img.src = `${imageRoot}/devices/${img.dataset.productShot}.en-US.light.png`; });
     applyProductCopy("en-US");
+    applyScreenshotNotice('overview', 'en-US', 'en-US');
     selection.disabled = true; toggle.disabled = true;
     restoreHash();
     console.error(error);

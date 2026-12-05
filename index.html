@@ -117,6 +117,14 @@
 
     [data-theme="dark"] .brand-mark { background: #f5f5f7; color: #000000; }
 
+    .site-links { display: flex; gap: 2px; flex-wrap: wrap; align-items: center; }
+    .site-links .nav-link { min-height: 44px; }
+    #products { scroll-margin-top: 24px; }
+    .home-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin-top: 24px; }
+    .portfolio-home .home-actions .home-wealthx-cta { margin-top: 0; }
+    .page-language { color: var(--muted); font-size: 13px; }
+    .page-language:empty { display: none; }
+
     .controls {
       display: flex;
       align-items: center;
@@ -340,7 +348,7 @@
       .controls {
         width: 100%;
         display: grid;
-        grid-template-columns: auto minmax(0, 1fr) auto;
+        grid-template-columns: minmax(0, 1fr) auto;
         gap: 4px;
       }
       .controls .control { width: 100%; }
@@ -374,8 +382,11 @@
         <span class="brand-mark" aria-hidden="true">W</span>
         <span>WERD</span>
       </a>
-      <div class="controls">
+      <nav class="site-links" aria-label="WERD">
+        <a class="nav-link" href="#products" data-i18n="home_entries_title">Products</a>
         <a class="nav-link" id="header-bio-link" href="bio.html" data-i18n="nav_bio">Biography</a>
+      </nav>
+      <div class="controls">
         <select class="control" id="language-select" aria-label="Language" data-i18n-attr="aria-label:wx_language"></select>
         <button class="control" id="theme-toggle" type="button" aria-pressed="false" title="Dark">
           <svg class="theme-toggle-icon theme-toggle-icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
@@ -390,14 +401,18 @@
         <div>
           <p class="kicker">WealthX</p>
           <h1 id="home-heading" data-i18n="hero_title">See every detail. Plan what comes next.</h1>
-          <p class="intro-copy" data-i18n="home_wealthx_desc">Bring everyday spending, shared expenses, budgets, and long-term plans into one clear view.</p><a class="home-wealthx-cta" id="wealthx-hero-link" href="wealthx.html#sharing"><span data-i18n="wx_sharing_cta">Explore Expense Sharing</span><span aria-hidden="true">↗</span></a>
+          <p class="intro-copy" data-i18n="home_wealthx_desc">Bring everyday spending, shared expenses, budgets, and long-term plans into one clear view.</p>
+          <div class="home-actions">
+            <a class="home-wealthx-cta" id="wealthx-overview-link" href="wealthx.html"><strong>WealthX</strong><span data-i18n="cta_features">Explore features</span><span aria-hidden="true">→</span></a>
+            <a class="home-wealthx-cta" id="wealthx-hero-link" href="wealthx.html#sharing"><span data-i18n="wx_sharing_cta">Explore Expense Sharing</span></a>
+          </div>
         </div>
         <div class="home-product-stage" aria-hidden="true">
           <img data-product-shot="overview" width="1000" height="2000" fetchpriority="high" decoding="async" alt="" /><noscript><img src="assets/wealthx/20261015/devices/overview.en-US.light.png" width="1000" height="2000" alt="" /></noscript>
         </div>
       </section>
 
-      <section aria-labelledby="entries-heading">
+      <section id="products" aria-labelledby="entries-heading">
         <div class="section-head">
           <h2 id="entries-heading" data-i18n="home_entries_title">Products</h2>
         </div>
@@ -422,10 +437,11 @@
             <div class="entry-copy">
               <h3>SightReader</h3>
               <p data-i18n="home_sightreader_desc">Read scores, annotate, and prepare your performance on iPad.</p>
+              <div class="page-language" id="sightreader-web-language"></div>
               <div class="entry-meta" aria-label="SightReader tags">
                 <span class="pill" data-i18n="home_sightreader_tag1">Sheet music</span>
                 <span class="pill">iPad</span>
-                <span class="pill" data-i18n="home_preview_tag">Product preview</span>
+
               </div>
             </div>
             
@@ -435,6 +451,7 @@
             <div class="entry-copy">
               <h3>TravelX</h3>
               <p data-i18n="home_travelx_desc">Plan places, days and stays together, with a map and daily itinerary.</p>
+              <div class="page-language" id="travelx-web-language"></div>
               <div class="entry-meta" aria-label="TravelX tags">
                 <span class="pill" data-i18n="home_travelx_tag1">Trip planning</span>
                 <span class="pill">iPhone · iPad</span>
@@ -576,11 +593,21 @@
       document.title = t("home_title");
       const suffix = `?lang=${encodeURIComponent(activeLocale)}`;
       document.getElementById("wealthx-link").href = `wealthx.html${suffix}`;
+      const overviewUrl = new URL("wealthx.html", location.href);
+      overviewUrl.searchParams.set("lang", activeLocale);
+      overviewUrl.searchParams.set("theme", explicitThemePreference || "system");
+      document.getElementById("wealthx-overview-link").href = overviewUrl.href;
       const productLocale = activeLocale.startsWith("zh-") ? "zh-Hans" : "en-US";
       const productTheme = explicitThemePreference || "system";
       const productRoute = productLocale === "zh-Hans" ? "-zh-Hans.html" : ".html";
       document.getElementById("sightreader-link").href = `sightreader${productRoute}?lang=${productLocale}&theme=${productTheme}`;
       document.getElementById("travelx-link").href = `travelx${productRoute}?lang=${productLocale}&theme=${productTheme}`;
+      for (const id of ["sightreader-web-language", "travelx-web-language"]) {
+        const note = document.getElementById(id);
+        const fallback = activeLocale.split("-")[0] !== "en" && activeLocale !== productLocale;
+        note.lang = productLocale;
+        note.textContent = fallback ? (productLocale === "zh-Hans" ? "此网页使用简体中文" : "This page is in English") : "";
+      }
       document.getElementById("header-bio-link").href = `bio.html${suffix}`;
       document.getElementById("footer-bio-link").href = `bio.html${suffix}`;
       document.getElementById("wealthx-privacy-link").href = `wealthx.html${suffix}#privacy`;
@@ -650,6 +677,7 @@
         url.searchParams.set("theme", theme);
         window.history.replaceState({}, "", url);
       }
+      document.documentElement.dataset.themePreference = explicitThemePreference || "system";
       const themeToggle = document.getElementById("theme-toggle");
       const themeLabel = theme === "dark" ? t("theme_dark") : t("theme_light");
       themeToggle.querySelector("[data-theme-toggle-label]").textContent = themeLabel;
@@ -680,6 +708,6 @@
       console.error(error);
     });
   </script>
-  <script src="assets/wealthx/20261015/hub.js" defer></script>
+  <script src="assets/wealthx/20261015/hub.js?v=werd-return" defer></script>
 </body>
 </html>

@@ -41,6 +41,7 @@
     target.searchParams.set("theme", theme.value);
     history.replaceState(null, "", target.href);
     updateTheme();
+    syncLinks(root.lang);
   });
   systemTheme.addEventListener("change", () => { if (theme.value === "system") updateTheme(); });
 
@@ -55,6 +56,7 @@
     home.searchParams.set("lang", language);
     home.searchParams.set("theme", theme.value);
     document.getElementById("tx-home").href = home.href;
+    document.querySelectorAll("[data-werd-return]").forEach(link => { link.href = home.href; });
     document.querySelectorAll("[data-static-locale]").forEach(link => {
       const target = new URL(link.getAttribute("href"), location.href);
       target.searchParams.set("theme", theme.value);

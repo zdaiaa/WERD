@@ -52,11 +52,12 @@
   <link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/wealthx.html?lang=en-US" />
   <title data-i18n="title">WealthX — See every detail. Plan what comes next.</title>
   <link rel="icon" href="favicon.ico" type="image/x-icon" />
-  <link rel="stylesheet" href="assets/wealthx/20261015/page.css?v=wealthx-duo-framed" />
+  <link rel="stylesheet" href="assets/wealthx/20261015/page.css?v=wealthx-locale-notes" />
   <script>(()=>{let t=new URLSearchParams(location.search).get('theme');try{t=t||localStorage.getItem('werd-theme')}catch{}if(!['light','dark'].includes(t))t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t})()</script>
   <script src="i18n/wealthx-product/copy.js?v=duo-budget" defer></script>
-  <script src="assets/wealthx/20261015/page.js?v=wealthx-duo-framed" defer></script>
+  <script src="assets/wealthx/20261015/page.js?v=werd-return" defer></script>
 <script id="schema-json" type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "WealthX", "operatingSystem": "iOS, iPadOS", "applicationCategory": "FinanceApplication", "url": "https://zdaiaa.github.io/WERD/wealthx.html?lang=en-US", "downloadUrl": "https://apps.apple.com/app/id6749512735", "description": "From day-to-day spending to shared project costs, bring accounts, budgets, and long-term plans into one clear view of your finances.", "inLanguage": "en-US"}, {"@type": "FAQPage", "inLanguage": "en-US", "mainEntity": [{"@type": "Question", "name": "How is Expense Sharing different from Split Bill?", "acceptedAnswer": {"@type": "Answer", "text": "Expense Sharing tracks payments made on behalf of a group, each person’s share, and suggested transfers to settle up. Split Bill allocates a single payment across multiple budgets."}}, {"@type": "Question", "name": "Does WealthX transfer money automatically?", "acceptedAnswer": {"@type": "Answer", "text": "No. Send or receive the money using your usual payment method, then use Checkout in WealthX to confirm that the payments are complete."}}, {"@type": "Question", "name": "Where can I use Expense Sharing?", "acceptedAnswer": {"@type": "Answer", "text": "Open a project budget in a Scenario to record prepayments, assign each person’s share, and review settlement suggestions."}}, {"@type": "Question", "name": "How do Smart Flows work?", "acceptedAnswer": {"@type": "Answer", "text": "Smart Flows use recent activity and spending frequency to suggest Flows you may need. Choose a Flow, enter the amount, and confirm the entry."}}, {"@type": "Question", "name": "Does Smart Budget change my budget automatically?", "acceptedAnswer": {"@type": "Answer", "text": "No. Smart Budget uses past transactions and current budgets to suggest changes to amounts or budget periods. You can review each suggestion, and changes apply only after you confirm."}}, {"@type": "Question", "name": "How can I get WealthX Pro?", "acceptedAnswer": {"@type": "Answer", "text": "WealthX Pro is available as a one-time purchase with no renewal, or as a monthly or annual subscription. If your Apple subscription is set to renew, turn off auto-renewal before buying Lifetime. You’ll keep Pro access for the period you’ve already paid for."}}, {"@type": "Question", "name": "Can I search, import, export, and back up my records?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can search your records and use the supported import, export, and backup options. Depending on your platform and settings, records are stored on your device or in your private iCloud database."}}]}]}</script>
+  <link rel="stylesheet" href="assets/product-return.css">
 </head>
 <body>
 <a data-i18n="wx_skip" href="#main" class="skip-link">Skip to content</a>
@@ -66,12 +67,19 @@
 <div class="nav-controls"><label class="sr-only" for="language-select" data-i18n="wx_language">Language</label><select id="language-select"><option value="en-US">English (US)</option></select>
 <button id="theme-toggle" class="theme-button" type="button" aria-label="Switch to dark appearance" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.5 14.2A8.7 8.7 0 0 1 9.8 3.5 8.7 8.7 0 1 0 20.5 14.2Z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button></div>
 </div></header>
+<div class="rail werd-return"><a class="werd-return-link" aria-label="WERD" data-home-link href="index.html"><span class="werd-return-mark" aria-hidden="true">W</span></a></div>
+<nav class="section-jump rail" aria-label="WealthX">
+  <a data-i18n="nav_features" href="#features">Features</a>
+  <a data-i18n="wx_sharing_nav" href="#sharing">Expense Sharing</a>
+  <a data-i18n="nav_questions" href="#questions">Questions</a>
+  <a data-i18n="nav_privacy" href="#privacy">Privacy</a>
+</nav>
 <main id="main">
 <section class="hero rail" aria-labelledby="hero-title"><div class="hero-copy">
 <p data-i18n="wx_hero_kicker" class="eyebrow">A clearer view of your finances</p><h1 data-i18n="hero_title" id="hero-title">See every detail. Plan what comes next.</h1><p data-i18n="hero_subtitle" class="lead">From day-to-day spending to shared project costs, bring accounts, budgets, and long-term plans into one clear view of your finances.</p>
 <div class="actions"><a data-i18n="cta_app_store" class="button primary" href="https://apps.apple.com/app/id6749512735">View on the App Store</a><a class="text-link" href="#sharing"><span data-i18n="wx_sharing_cta" >Explore Expense Sharing</span><span aria-hidden="true">↗</span></a></div>
 <p class="hero-note" data-wealthx-product-copy="wx_pro_hero">WealthX Pro: one-time purchase, or monthly or annual subscription.</p>
-</div><figure class="hero-product"><img data-product-shot="overview" width="1000" height="2000" loading="eager" decoding="async" fetchpriority="high" alt="The WealthX Summary screen shows net income, net assets, and budget status." data-i18n-attr="alt:wx_summary_alt" /><noscript><img src="assets/wealthx/20261015/devices/overview.en-US.light.png" width="1000" height="2000" loading="eager" decoding="async" fetchpriority="high" alt="The WealthX Summary screen shows net income, net assets, and budget status." /></noscript></figure></section>
+</div><figure class="hero-product"><img data-product-shot="overview" width="1000" height="2000" loading="eager" decoding="async" fetchpriority="high" alt="The WealthX Summary screen shows net income, net assets, and budget status." data-i18n-attr="alt:wx_summary_alt" /><noscript><img src="assets/wealthx/20261015/devices/overview.en-US.light.png" width="1000" height="2000" loading="eager" decoding="async" fetchpriority="high" alt="The WealthX Summary screen shows net income, net assets, and budget status." /></noscript><figcaption class="screenshot-language-note" data-screenshot-fallback="overview" hidden></figcaption></figure></section>
 <section class="duo-section rail" id="iphone-duo" aria-labelledby="duo-title">
   <div class="section-heading">
     <p class="duo-kicker">iPhone Duo</p>
@@ -81,6 +89,7 @@
   <figure class="duo-preview">
     <img data-duo-image src="assets/wealthx/duo/budget-framed.en-US.1280.webp" srcset="assets/wealthx/duo/budget-framed.en-US.640.webp 640w, assets/wealthx/duo/budget-framed.en-US.1280.webp 1280w" width="3093" height="2247" sizes="(max-width: 720px) calc(100vw - 40px), (max-width: 924px) calc(100vw - 64px), 860px" loading="lazy" decoding="async" alt="WealthX on iPhone Duo: the budget list is on the left and the Food &amp; Drink spending breakdown is on the right." data-wealthx-product-alt="wx_duo_alt" />
   </figure>
+  <p class="screenshot-language-note" data-screenshot-fallback="duo" hidden></p>
 </section>
 <section class="sharing-section" id="sharing" aria-labelledby="sharing-title"><div class="rail"><div class="section-heading">
 <p data-i18n="wx_sharing_label" class="eyebrow">Expense Sharing</p><h2 data-i18n="wx_sharing_title" id="sharing-title">See each person’s share.</h2><p data-i18n="wx_sharing_body" class="section-intro">For trips, meals, and plans together. Track who paid, each person’s share, and what is left to settle.</p></div>

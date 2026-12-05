@@ -1,0 +1,127 @@
+/* TravelX public preview. The sample is editorial content, not a device mockup. */
+html[lang="en-US"] [data-tx-preview-copy="zh-Hans"],
+html[lang="zh-Hans"] [data-tx-preview-copy="en-US"] {
+  display: none;
+}
+
+.tx-preview-hero {
+  column-gap: clamp(28px, 5vw, 76px);
+}
+
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-block-size: 44px;
+}
+
+.tx-preview-status {
+  margin-block: 12px 16px;
+}
+
+.tx-preview-platform {
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.tx-preview-hero .actions .text-link {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+}
+
+.tx-preview-day {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(20px, 3vw, 38px);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  background: var(--surface);
+  box-shadow: 0 20px 52px rgba(0, 0, 0, .05);
+  scroll-margin-block-start: 16px;
+}
+
+.tx-preview-day-label {
+  margin-bottom: 12px;
+  color: var(--blue);
+}
+
+.tx-preview-day h2 {
+  font-size: clamp(28px, 3.4vw, 40px);
+  letter-spacing: -.04em;
+}
+
+.tx-preview-timeline {
+  --tx-track: 12px;
+  list-style: none;
+  margin: 24px 0 18px;
+  padding: 0;
+}
+
+.tx-preview-timeline li {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  column-gap: 22px;
+  position: relative;
+  padding-block: 13px;
+}
+
+.tx-preview-timeline li::before {
+  content: "";
+  position: absolute;
+  inset: 21px auto -21px calc(3.5rem + 10px);
+  inline-size: 2px;
+  background: var(--line);
+}
+
+.tx-preview-timeline li:last-child::before {
+  display: none;
+}
+
+.tx-preview-timeline li::after {
+  content: "";
+  position: absolute;
+  inset: 21px auto auto calc(3.5rem + 7px);
+  inline-size: 8px;
+  block-size: 8px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+
+.tx-preview-timeline time {
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+.tx-preview-timeline strong {
+  font-size: 16px;
+}
+
+.tx-preview-timeline p,
+.tx-preview-day figcaption {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.tx-preview-day figcaption {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+
+@media (max-width: 720px) {
+  .tx-preview-hero { padding-block-start: 32px; }
+  .tx-preview-day { max-width: 560px; }
+  .nav:has(+ main .tx-preview-hero) .nav-links { row-gap: 0; }
+  .nav:has(+ main .tx-preview-hero) .nav-links a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 44px;
+  }
+}
+
+@media (max-width: 360px) {
+  .tx-preview-hero h1 { font-size: 36px; }
+  .tx-preview-timeline li { column-gap: 18px; }
+}
