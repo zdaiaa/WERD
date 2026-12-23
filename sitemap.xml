@@ -5,8 +5,756 @@
     <loc>https://zdaiaa.github.io/WERD/</loc>
     <lastmod>2026-10-26</lastmod>
   </url>
-  <url><loc>https://zdaiaa.github.io/WERD/sightreader.html</loc><lastmod>2026-10-26</lastmod></url>
-  <url><loc>https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html</loc><lastmod>2026-10-26</lastmod></url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-ja.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-ko.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-de-DE.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-es-ES.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-fr-FR.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-it.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-nl-NL.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-pt-BR.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-sv.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-cs.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-da.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-fi.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-hi.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-id.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-ms.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-no.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-pl.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-pt-PT.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-ro.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-th.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-tr.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
+  <url>
+    <loc>https://zdaiaa.github.io/WERD/sightreader-vi.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zdaiaa.github.io/WERD/sightreader-zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zdaiaa.github.io/WERD/sightreader-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zdaiaa.github.io/WERD/sightreader-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://zdaiaa.github.io/WERD/sightreader-de-DE.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://zdaiaa.github.io/WERD/sightreader-es-ES.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://zdaiaa.github.io/WERD/sightreader-fr-FR.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zdaiaa.github.io/WERD/sightreader-it.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://zdaiaa.github.io/WERD/sightreader-nl-NL.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://zdaiaa.github.io/WERD/sightreader-pt-BR.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://zdaiaa.github.io/WERD/sightreader-sv.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://zdaiaa.github.io/WERD/sightreader-cs.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://zdaiaa.github.io/WERD/sightreader-da.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://zdaiaa.github.io/WERD/sightreader-fi.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://zdaiaa.github.io/WERD/sightreader-hi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://zdaiaa.github.io/WERD/sightreader-id.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://zdaiaa.github.io/WERD/sightreader-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://zdaiaa.github.io/WERD/sightreader-no.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://zdaiaa.github.io/WERD/sightreader-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://zdaiaa.github.io/WERD/sightreader-pt-PT.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://zdaiaa.github.io/WERD/sightreader-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://zdaiaa.github.io/WERD/sightreader-th.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zdaiaa.github.io/WERD/sightreader-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://zdaiaa.github.io/WERD/sightreader-vi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zdaiaa.github.io/WERD/sightreader.html"/>
+  </url>
   <url><loc>https://zdaiaa.github.io/WERD/wealthx.html?lang=cs</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://zdaiaa.github.io/WERD/wealthx.html?lang=da</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://zdaiaa.github.io/WERD/wealthx.html?lang=de-DE</loc><lastmod>2026-08-26</lastmod></url>
